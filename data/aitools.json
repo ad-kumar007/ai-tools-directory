@@ -273,5 +273,21 @@
     "logo": "https://images.unsplash.com/photo-1542744094-3a31f272c490?w=400&h=400&fit=crop",
     "website": "https://www.beautiful.ai",
     "features": ["Auto-design", "Smart templates", "Team collaboration", "Brand consistency"]
+  },
+  {
+    "id": "26",
+    "name": "LobbyClip",
+    "slug": "lobbyclip",
+    "category": "Video Generation",
+    "description": "LobbyClip is a web application for creating Hotel Lobby-style duo clips from two photos of friends, couples or pets. Users select a clip duration from one to fifteen seconds and export an MP4 in 480p or 720p. Video generation uses one-time purchases or prepaid credit packs rather than a subscription. A separate photo-layout preview can be downloaded as a free PNG; it does not include AI video generation. Eligible Google accounts may receive one lifetime three-second 480p video trial during daily trial hours, subject to service capacity. Guest purchases and generation are supported. The interface is available in English, Chinese, Spanish, Portuguese and French. LobbyClip is proprietary hosted software and does not offer a public API.",
+    "pricing": "Paid",
+    "logo": "https://www.lobbyclip.com/images/lobbyclip-logo.webp",
+    "website": "https://www.lobbyclip.com/",
+    "features": [
+      "Two-photo duo video creation",
+      "1–15-second 480p or 720p MP4 export",
+      "One-time purchases or prepaid credits",
+      "Separate free PNG photo-layout preview"
+    ]
   }
 ]
